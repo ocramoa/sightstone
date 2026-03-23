@@ -1,0 +1,2 @@
+# sightstone
+scrivener plugin claude
